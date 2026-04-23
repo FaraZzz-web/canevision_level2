@@ -1,0 +1,136 @@
+.contact-page {
+  padding: 4rem 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 80px);
+}
+
+.form-wrapper {
+  background: var(--bg-card);
+  padding: 3rem;
+  border-radius: 16px;
+  max-width: 550px;
+  width: 100%;
+  margin: 0 auto;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--earth-tone);
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon {
+  position: absolute;
+  left: 1rem;
+  color: var(--text-muted);
+  transition: color 0.3s ease;
+}
+
+.input-wrapper input {
+  width: 100%;
+  padding: 1rem 1rem 1rem 3rem;
+  background: rgba(0,0,0,0.3);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 8px;
+  color: var(--text-main);
+  font-family: inherit;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.input-wrapper input:focus {
+  border-color: var(--tech-accent);
+  background: rgba(0,0,0,0.5);
+  box-shadow: 0 0 0 4px var(--tech-accent-glow);
+}
+
+.input-wrapper input:focus + .input-icon {
+  color: var(--tech-accent);
+}
+
+.form-group.invalid input {
+  border-color: var(--error);
+}
+
+.form-group.invalid .input-icon {
+  color: var(--error);
+}
+
+.error-text {
+  color: var(--error);
+  font-size: 0.85rem;
+  display: block;
+  margin-top: 0.5rem;
+}
+
+.password-strength {
+  height: 4px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 2px;
+  margin-top: 0.5rem;
+  overflow: hidden;
+}
+
+.strength-bar {
+  height: 100%;
+  transition: all 0.3s ease;
+}
+
+.submit-btn {
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+.mr-2 {
+  margin-right: 0.5rem;
+}
+
+.success-message {
+  text-align: center;
+  padding: 2rem 0;
+  color: var(--tech-accent);
+  animation: fadeIn 0.5s ease;
+}
+
+.success-message h3 {
+  color: var(--tech-accent);
+  margin-top: 1rem;
+}
+
+.success-message p {
+  color: var(--text-main);
+}
+
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+  .form-wrapper { padding: 2rem; }
+}
